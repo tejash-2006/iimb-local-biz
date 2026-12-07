@@ -1,0 +1,15 @@
+{
+  "name": "lolo-cafe-static",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "rm -rf dist && mkdir -p dist && cp -r index.html css js assets dist/",
+    "preview": "node server.js",
+    "clean": "rm -rf dist",
+    "lint": "node --check js/cafeConfig.js && node --check js/main.js && node --check server.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

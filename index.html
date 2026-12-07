@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LOLO Café — Jhunsi, Prayagraj | Good Coffee. Good People. Good Times.</title>
+    <meta
+      name="description"
+      content="LOLO Café in Jhunsi, Prayagraj. Your neighbourhood spot for coffee, conversations and moments worth slowing down for. Open daily 9:00 AM – 10:00 PM."
+    />
+    <meta property="og:title" content="LOLO Café — Jhunsi, Prayagraj" />
+    <meta
+      property="og:description"
+      content="Your neighbourhood spot for coffee, conversations and moments worth slowing down for. Open daily 9 AM – 10 PM."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#30271F" />
+    <link rel="icon" type="image/png" href="assets/photos/lolo-mark-dark.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CafeOrCoffeeShop",
+        "name": "LOLO Café",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "CWF7+F8Q, Avas Vikas, Sector Number 2, Yojna-3, Jhusi",
+          "addressLocality": "Prayagraj",
+          "addressRegion": "Uttar Pradesh",
+          "postalCode": "211019",
+          "addressCountry": "IN"
+        },
+        "telephone": "+918858626787",
+        "openingHours": "Mo-Su 09:00-22:00",
+        "sameAs": [
+          "https://www.instagram.com/lolocafe.jhunsi/",
+          "https://maps.app.goo.gl/QrVdy49LPaDBJWmq7"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <!-- ===================================================================
+         1. STICKY NAVIGATION HEADER & MOBILE DRAWER
+         =================================================================== -->
+    <header id="site-header" class="site-header">
+      <div class="container header-inner">
+        <a
+          href="#home"
+          data-scroll-link
+          class="brand-lockup"
+          aria-label="LOLO Café Home"
+        >
+          <img
+            src="assets/photos/lolo-mark-cream.png"
+            alt=""
+            aria-hidden="true"
+            referrerpolicy="no-referrer"
+            class="brand-mark"
+          />
+          <span class="brand-wordmark">LOLO</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="primary-nav">
+          <a href="#home" data-scroll-link class="nav-link">Home</a>
+          <a href="#our-story" data-scroll-link class="nav-link">Our Story</a>
+          <a href="#experience" data-scroll-link class="nav-link">Experience</a>
+          <a href="#gallery" data-scroll-link class="nav-link">Gallery</a>
+          <a href="#find-us" data-scroll-link class="nav-link">Find Us</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#find-us" data-scroll-link class="header-cta">
+            <span>Visit Us</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" />
+            </svg>
+          </a>
+
+          <button
+            type="button"
+            id="mobile-menu-open"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            class="mobile-menu-btn"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" x2="20" y1="12" y2="12" />
+              <line x1="4" x2="20" y1="6" y2="6" />
+              <line x1="4" x2="20" y1="18" y2="18" />
+            </svg>
+            <span>Menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div
+      id="mobile-drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Mobile Navigation"
+      hidden
+      class="mobile-drawer"
+    >
+      <div>
+        <div class="mobile-drawer-top">
+          <div class="brand-lockup">
+            <img
+              src="assets/photos/lolo-mark-cream.png"
+              alt=""
+              aria-hidden="true"
+              referrerpolicy="no-referrer"
+              class="brand-mark"
+            />
+            <span class="brand-wordmark">LOLO</span>
+          </div>
+          <button
+            type="button"
+            id="mobile-menu-close"
+            aria-label="Close navigation menu"
+            class="mobile-close-btn"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <nav class="mobile-nav-list" aria-label="Mobile links">
+          <a href="#home" data-scroll-link class="mobile-nav-link">
+            <span>Home</span>
+            <span class="mobile-nav-num tabular-nums">01</span>
+          </a>
+          <a href="#our-story" data-scroll-link class="mobile-nav-link">
+            <span>Our Story</span>
+            <span class="mobile-nav-num tabular-nums">02</span>
+          </a>
+          <a href="#experience" data-scroll-link class="mobile-nav-link">
+            <span>Experience</span>
+            <span class="mobile-nav-num tabular-nums">03</span>
+          </a>
+          <a href="#gallery" data-scroll-link class="mobile-nav-link">
+            <span>Gallery</span>
+            <span class="mobile-nav-num tabular-nums">04</span>
+          </a>
+          <a href="#find-us" data-scroll-link class="mobile-nav-link">
+            <span>Find Us</span>
+            <span class="mobile-nav-num tabular-nums">05</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="mobile-drawer-bottom">
+        <div class="mobile-meta">
+          <p class="mobile-meta-hours">Every day, 9:00 AM – 10:00 PM</p>
+          <p>Avas Vikas, Sector 2, Yojna-3, Jhusi, Prayagraj 211019</p>
+        </div>
+
+        <div class="mobile-cta-grid">
+          <a href="#find-us" data-scroll-link class="mobile-btn-primary">
+            Visit Us
+          </a>
+          <a
+            href="https://wa.me/918858626787"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mobile-btn-secondary"
+          >
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <main class="site-main">
+      <!-- =================================================================
+           2. HERO SECTION
+           ================================================================= -->
+      <section id="home" class="hero-section">
+        <div class="hero-backdrop">
+          <video
+            autoplay
+            loop
+            muted
+            playsinline
+            poster="assets/thumbs/C2258.jpg"
+            aria-hidden="true"
+            class="hero-backdrop-video"
+          >
+            <source src="assets/reels/C2258.mp4" type="video/mp4" />
+          </video>
+          <div aria-hidden="true" class="hero-backdrop-scrim"></div>
+        </div>
+
+        <div class="container hero-content">
+          <div class="hero-meta-bar hero-anim-1">
+            <span class="hero-meta-neighborhood">Jhunsi, Prayagraj</span>
+            <span aria-hidden="true">·</span>
+            <span>Every day, 9:00 AM – 10:00 PM</span>
+          </div>
+
+          <div class="hero-grid">
+            <div class="hero-left">
+              <div>
+                <h1 class="hero-title hero-anim-2">
+                  <span class="hero-title-line">GOOD COFFEE.</span>
+                  <span class="hero-title-line">GOOD PEOPLE.</span>
+                  <span class="hero-title-line is-accent">GOOD TIMES.</span>
+                </h1>
+
+                <p class="hero-subcopy hero-anim-3">
+                  Your neighbourhood spot for coffee, conversations and moments worth slowing down for.
+                </p>
+              </div>
+
+              <div class="hero-cta-bar hero-anim-4">
+                <a href="#our-story" data-scroll-link class="btn-primary-hero">
+                  <span>Explore LOLO</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m7 7 10 10" />
+                    <path d="M17 7v10H7" />
+                  </svg>
+                </a>
+
+                <a href="#find-us" data-scroll-link class="btn-secondary-hero">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <span>Find Us</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="hero-right hero-anim-3">
+              <div class="hero-media-card">
+                <img
+                  src="assets/photos/kulhad-coffee-fries.webp"
+                  alt="Warm kulhad coffees and crispy seasoned fries served at LOLO Café in Jhunsi"
+                  referrerpolicy="no-referrer"
+                  data-fallback-label="LOLO Café · Jhunsi"
+                  class="hero-media-img"
+                />
+                <div aria-hidden="true" class="hero-media-scrim"></div>
+                <div class="hero-media-caption">
+                  <p class="hero-media-kicker">Served Warm in Jhunsi</p>
+                  <p class="hero-media-title">Kulhad Coffee &amp; Fresh Café Plates</p>
+                </div>
+              </div>
+
+              <div class="hero-info-strip">
+                <div class="hero-info-left">
+                  <img
+                    src="assets/photos/lolo-mark-cream.png"
+                    alt="LOLO Café emblem"
+                    referrerpolicy="no-referrer"
+                    class="hero-info-mark"
+                  />
+                  <div class="hero-info-text">
+                    <p class="hero-info-name">LOLO Café</p>
+                    <p class="hero-info-addr">
+                      Avas Vikas, Sector 2, Yojna-3, Jhusi, Prayagraj 211019
+                    </p>
+                  </div>
+                </div>
+                <span class="hero-info-hours tabular-nums">9 AM – 10 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           3. MARQUEE STRIP
+           ================================================================= -->
+      <div aria-label="Café highlights ticker" class="marquee-wrap">
+        <div id="marquee-track" class="animate-lolo-marquee">
+          <div class="marquee-item"><span class="marquee-phrase">GOOD COFFEE</span><span aria-hidden="true" class="marquee-sep">/</span></div>
+          <div class="marquee-item"><span class="marquee-phrase">JHUNSI, PRAYAGRAJ</span><span aria-hidden="true" class="marquee-sep">/</span></div>
+          <div class="marquee-item"><span class="marquee-phrase">OPEN DAILY 9 AM – 10 PM</span><span aria-hidden="true" class="marquee-sep">/</span></div>
+          <div class="marquee-item"><span class="marquee-phrase">MOMENTS WORTH SLOWING DOWN FOR</span><span aria-hidden="true" class="marquee-sep">/</span></div>
+          <div class="marquee-item"><span class="marquee-phrase">NEIGHBOURHOOD CAFÉ</span><span aria-hidden="true" class="marquee-sep">/</span></div>
+          <div class="marquee-item"><span class="marquee-phrase">CONVERSATIONS &amp; COMFORT</span><span aria-hidden="true" class="marquee-sep">/</span></div>
+          <div class="marquee-item"><span class="marquee-phrase">GOOD COFFEE</span><span aria-hidden="true" class="marquee-sep">/</span></div>
+          <div class="marquee-item"><span class="marquee-phrase">JHUNSI, PRAYAGRAJ</span><span aria-hidden="true" class="marquee-sep">/</span></div>
+          <div class="marquee-item"><span class="marquee-phrase">OPEN DAILY 9 AM – 10 PM</span><span aria-hidden="true" class="marquee-sep">/</span></div>
+          <div class="marquee-item"><span class="marquee-phrase">MOMENTS WORTH SLOWING DOWN FOR</span><span aria-hidden="true" class="marquee-sep">/</span></div>
+          <div class="marquee-item"><span class="marquee-phrase">NEIGHBOURHOOD CAFÉ</span><span aria-hidden="true" class="marquee-sep">/</span></div>
+          <div class="marquee-item"><span class="marquee-phrase">CONVERSATIONS &amp; COMFORT</span><span aria-hidden="true" class="marquee-sep">/</span></div>
+        </div>
+      </div>
+
+      <!-- =================================================================
+           4. ABOUT LOLO SECTION
+           ================================================================= -->
+      <section id="our-story" class="about-section">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-copy-col" data-reveal>
+              <p class="section-kicker">Our Story · Jhunsi, Prayagraj</p>
+              <h2 class="section-heading">MORE THAN JUST A COFFEE STOP.</h2>
+
+              <div class="about-paragraphs">
+                <p>
+                  Some places are made for rushing through. Others are made for staying a little longer.
+                </p>
+                <p>
+                  LOLO is your neighbourhood space to catch up, take a break and enjoy the little things.
+                </p>
+              </div>
+
+              <dl class="about-highlights">
+                <div class="highlight-item">
+                  <dt class="highlight-label">Neighbourhood</dt>
+                  <dd class="highlight-value">Avas Vikas, Jhunsi</dd>
+                </div>
+                <div class="highlight-item">
+                  <dt class="highlight-label">Open Daily</dt>
+                  <dd class="highlight-value">9:00 AM – 10:00 PM</dd>
+                </div>
+                <div class="highlight-item">
+                  <dt class="highlight-label">Atmosphere</dt>
+                  <dd class="highlight-value">Warm, relaxed &amp; unhurried</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="about-photos-col" data-reveal>
+              <figure class="about-photo-frame is-primary">
+                <img
+                  src="assets/photos/storefront.webp"
+                  alt="LOLO Café &amp; Restaurant storefront exterior in Jhunsi, Prayagraj"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  data-fallback-label="LOLO Café Storefront"
+                  data-fallback-light
+                  class="zoom-img"
+                />
+              </figure>
+
+              <figure class="about-photo-frame is-secondary">
+                <img
+                  src="assets/photos/mint-cooler-sandwich.webp"
+                  alt="Chilled mint cooler and toasted grilled sandwich on a wooden café table"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  data-fallback-label="Fresh Café Table"
+                  data-fallback-light
+                  class="zoom-img"
+                />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           5. THE LOLO EXPERIENCE (01 — 03)
+           ================================================================= -->
+      <section id="experience" class="experience-section">
+        <div class="container">
+          <div class="experience-header">
+            <p class="section-kicker is-yellow">The LOLO Experience</p>
+            <h2 class="section-heading">THREE REASONS TO STAY A LITTLE LONGER.</h2>
+          </div>
+
+          <div id="experience-list" class="experience-list">
+            <!-- Row 01 -->
+            <article class="experience-row" data-reveal data-experience-index="0">
+              <div class="experience-copy">
+                <div class="experience-title-row">
+                  <span class="experience-num tabular-nums">01</span>
+                  <span aria-hidden="true" class="experience-dash">—</span>
+                  <h3 class="experience-title">COFFEE &amp; COMFORT</h3>
+                </div>
+                <p class="experience-subtitle">A place to enjoy your favourite café moments.</p>
+                <p class="experience-desc">
+                  From steamed frothy cups served warm to crisp toasted sandwiches, wraps, and chilled mint coolers, every order is made for unhurried table time.
+                </p>
+                <div class="experience-toggle-wrap">
+                  <button type="button" class="btn-reel-toggle" data-reel-toggle="0" aria-pressed="false">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polygon points="6 3 20 12 6 21 6 3" />
+                    </svg>
+                    <span>Watch Behind-the-Bar Reel</span>
+                  </button>
+                </div>
+              </div>
+              <div class="experience-media-col">
+                <div class="experience-media-frame aspect-portrait" data-experience-media="0">
+                  <img
+                    src="assets/photos/crema-espresso-cup.webp"
+                    alt="Hot coffee with velvety crema in a glass mug at LOLO Café"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                    data-fallback-label="01 — COFFEE &amp; COMFORT"
+                  />
+                </div>
+              </div>
+            </article>
+
+            <!-- Row 02 -->
+            <article class="experience-row is-reversed" data-reveal data-experience-index="1">
+              <div class="experience-copy">
+                <div class="experience-title-row">
+                  <span class="experience-num tabular-nums">02</span>
+                  <span aria-hidden="true" class="experience-dash">—</span>
+                  <h3 class="experience-title">PEOPLE &amp; CONVERSATIONS</h3>
+                </div>
+                <p class="experience-subtitle">Good company makes ordinary days better.</p>
+                <p class="experience-desc">
+                  Whether it is catching up after college lectures, sharing a platter with friends, or lingering over an unhurried evening chat, the table is always open.
+                </p>
+                <div class="experience-toggle-wrap">
+                  <button type="button" class="btn-reel-toggle" data-reel-toggle="1" aria-pressed="false">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polygon points="6 3 20 12 6 21 6 3" />
+                    </svg>
+                    <span>Watch Behind-the-Bar Reel</span>
+                  </button>
+                </div>
+              </div>
+              <div class="experience-media-col">
+                <div class="experience-media-frame aspect-landscape" data-experience-media="1">
+                  <img
+                    src="assets/photos/kulhad-coffee-fries.webp"
+                    alt="Two warm coffees and seasoned fries shared across a wooden table at LOLO Café"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                    data-fallback-label="02 — PEOPLE &amp; CONVERSATIONS"
+                  />
+                </div>
+              </div>
+            </article>
+
+            <!-- Row 03 -->
+            <article class="experience-row" data-reveal data-experience-index="2">
+              <div class="experience-copy">
+                <div class="experience-title-row">
+                  <span class="experience-num tabular-nums">03</span>
+                  <span aria-hidden="true" class="experience-dash">—</span>
+                  <h3 class="experience-title">YOUR EVERYDAY ESCAPE</h3>
+                </div>
+                <p class="experience-subtitle">A comfortable space to pause, relax and recharge.</p>
+                <p class="experience-desc">
+                  Step inside off the Jhunsi street into warm wood tones, soft ambient lighting, and a neighbourhood pace that lets the afternoon slow down.
+                </p>
+                <div class="experience-toggle-wrap">
+                  <button type="button" class="btn-reel-toggle" data-reel-toggle="2" aria-pressed="false">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polygon points="6 3 20 12 6 21 6 3" />
+                    </svg>
+                    <span>Watch Behind-the-Bar Reel</span>
+                  </button>
+                </div>
+              </div>
+              <div class="experience-media-col">
+                <div class="experience-media-frame aspect-portrait" data-experience-media="2">
+                  <img
+                    src="assets/photos/cooler-bar-counter.webp"
+                    alt="Chilled mint-lemon cooler resting on the LOLO Café bar counter"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                    data-fallback-label="03 — YOUR EVERYDAY ESCAPE"
+                  />
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           6. GALLERY SECTION + UNIFIED LIGHTBOX
+           ================================================================= -->
+      <section id="gallery" class="gallery-section">
+        <div class="container">
+          <div class="gallery-top">
+            <div class="gallery-heading-wrap">
+              <p class="section-kicker">Visual Journal · Shot at LOLO</p>
+              <h2 class="section-heading">INSIDE THE NEIGHBOURHOOD SPACE.</h2>
+              <p class="gallery-subcopy">
+                Authentic moments from our counter, kitchen, and tables in Jhunsi—click any frame or reel to view in full detail.
+              </p>
+            </div>
+
+            <div
+              role="tablist"
+              aria-label="Filter gallery by category"
+              class="gallery-filters"
+              id="gallery-filters"
+            >
+              <button type="button" role="tab" aria-selected="true" data-filter="All" class="filter-tab is-active">
+                All
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-filter="Coffee &amp; Bites" class="filter-tab">
+                Coffee &amp; Bites
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-filter="Space" class="filter-tab">
+                Space
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-filter="Behind the Bar" class="filter-tab">
+                Behind the Bar
+              </button>
+            </div>
+          </div>
+
+          <div id="gallery-grid" class="gallery-grid">
+            <!-- Populated and kept interactive from js/cafeConfig.js -->
+          </div>
+        </div>
+
+        <div
+          id="gallery-lightbox"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Gallery Viewer"
+          hidden
+          class="lightbox-backdrop"
+        >
+          <div id="lightbox-dialog" class="lightbox-dialog">
+            <div class="lightbox-topbar">
+              <div class="lightbox-meta">
+                <span id="lightbox-category" class="lightbox-cat"></span>
+                <span aria-hidden="true">·</span>
+                <span id="lightbox-title" class="lightbox-title"></span>
+              </div>
+
+              <button
+                type="button"
+                id="lightbox-close"
+                aria-label="Close lightbox"
+                class="lightbox-close-btn"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 6 6 18" />
+                  <path d="m6 6 12 12" />
+                </svg>
+              </button>
+            </div>
+
+            <div id="lightbox-stage" class="lightbox-stage"></div>
+
+            <div class="lightbox-bottom">
+              <p id="lightbox-caption" class="lightbox-caption"></p>
+
+              <div class="lightbox-nav">
+                <span id="lightbox-counter" class="lightbox-counter tabular-nums"></span>
+                <button
+                  type="button"
+                  id="lightbox-prev"
+                  aria-label="Previous item"
+                  class="lightbox-arrow-btn"
+                >
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m15 18-6-6 6-6" />
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  id="lightbox-next"
+                  aria-label="Next item"
+                  class="lightbox-arrow-btn"
+                >
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m9 18 6-6-6-6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           7. CUSTOMER LOVE SECTION (CLEARLY LABELLED SAMPLE CARDS)
+           ================================================================= -->
+      <section aria-labelledby="testimonials-heading" class="testimonials-section">
+        <div class="container">
+          <div class="testimonials-top">
+            <div class="testimonials-heading-wrap">
+              <p class="section-kicker">Customer Love · Sample Layout</p>
+              <h2 id="testimonials-heading" class="section-heading">
+                WORDS FROM THE TABLE.
+              </h2>
+              <p class="testimonials-disclaimer">
+                Placeholder cards shown below—replace these sample entries in js/cafeConfig.js with verified Google Reviews from your listing.
+              </p>
+            </div>
+
+            <a
+              href="https://maps.app.goo.gl/QrVdy49LPaDBJWmq7"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-reviews-link"
+            >
+              <span>See Google Reviews</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg>
+            </a>
+          </div>
+
+          <div id="testimonials-grid" class="testimonials-grid">
+            <article class="review-card" data-reveal>
+              <div class="review-card-top">
+                <div class="review-card-meta">
+                  <span class="review-label">Sample Guest Card 01</span>
+                  <div class="review-stars" aria-label="5 out of 5 stars sample rating">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  </div>
+                </div>
+                <blockquote class="review-quote">
+                  “Sample review card ready for a real LOLO Café guest quote about evening coffee, warm snacks, and relaxed time with friends in Jhunsi.”
+                </blockquote>
+              </div>
+              <footer class="review-footer">
+                <p class="review-author">Placeholder Entry · Replace with Google Review</p>
+                <p class="review-context">Verified Google Review Slot</p>
+              </footer>
+            </article>
+
+            <article class="review-card" data-reveal>
+              <div class="review-card-top">
+                <div class="review-card-meta">
+                  <span class="review-label">Sample Guest Card 02</span>
+                  <div class="review-stars" aria-label="5 out of 5 stars sample rating">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  </div>
+                </div>
+                <blockquote class="review-quote">
+                  “Sample review card reserved for an authentic customer review highlighting the welcoming atmosphere, service, and neighbourhood vibe.”
+                </blockquote>
+              </div>
+              <footer class="review-footer">
+                <p class="review-author">Placeholder Entry · Replace with Google Review</p>
+                <p class="review-context">Verified Google Review Slot</p>
+              </footer>
+            </article>
+
+            <article class="review-card" data-reveal>
+              <div class="review-card-top">
+                <div class="review-card-meta">
+                  <span class="review-label">Sample Guest Card 03</span>
+                  <div class="review-stars" aria-label="5 out of 5 stars sample rating">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  </div>
+                </div>
+                <blockquote class="review-quote">
+                  “Sample review card ready for a verified Google Maps review covering favourite drinks, grilled bites, and casual study or catch-up sessions.”
+                </blockquote>
+              </div>
+              <footer class="review-footer">
+                <p class="review-author">Placeholder Entry · Replace with Google Review</p>
+                <p class="review-context">Verified Google Review Slot</p>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           8. LOCATION & EMBEDDED GOOGLE MAP
+           ================================================================= -->
+      <section id="find-us" class="location-section">
+        <div class="container">
+          <div class="location-grid">
+            <div class="location-info-col" data-reveal>
+              <div class="location-header">
+                <p class="section-kicker is-yellow">Location · Jhunsi, Prayagraj</p>
+                <h2 class="section-heading">FIND YOUR WAY TO LOLO.</h2>
+              </div>
+
+              <div class="location-details">
+                <div class="location-detail-row">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="location-icon">
+                    <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <div class="location-detail-body">
+                    <p class="location-detail-label">Address</p>
+                    <p id="location-address-text" class="location-detail-text">
+                      CWF7+F8Q, Avas Vikas, Sector Number 2, Yojna-3, Jhusi, Prayagraj, Uttar Pradesh 211019, India
+                    </p>
+                    <button type="button" id="copy-address-btn" class="copy-address-btn">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                        <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                      </svg>
+                      <span>Copy Address</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="location-detail-row">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="location-icon">
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg>
+                  <div class="location-detail-body">
+                    <p class="location-detail-label">Opening Hours</p>
+                    <p class="location-detail-text tabular-nums">Daily · 9 AM – 10 PM</p>
+                    <p class="location-detail-note">Open every day including weekends</p>
+                  </div>
+                </div>
+
+                <div class="location-detail-row">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="location-icon">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                  <div class="location-detail-body">
+                    <p class="location-detail-label">Phone</p>
+                    <a href="tel:+918858626787" class="location-phone-link tabular-nums">
+                      +91 88586 26787
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <a
+                  href="https://maps.app.goo.gl/QrVdy49LPaDBJWmq7"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-directions"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polygon points="3 11 22 2 13 21 11 13 3 11" />
+                  </svg>
+                  <span>Get Directions</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="location-map-col" data-reveal>
+              <div class="location-map-frame">
+                <iframe
+                  title="LOLO Café Location Map in Jhunsi, Prayagraj"
+                  src="https://maps.google.com/maps?q=LOLO+Cafe,+CWF7%2BF8Q,+Avas+Vikas,+Sector+Number+2,+Yojna-3,+Jhusi,+Prayagraj,+Uttar+Pradesh+211019&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           9. CONTACT SECTION
+           ================================================================= -->
+      <section id="contact" class="contact-section">
+        <div class="container">
+          <div class="contact-card" data-reveal>
+            <div class="contact-left">
+              <p class="section-kicker">Connect &amp; Drop By</p>
+              <h2 class="contact-heading">GOOD TIMES ARE BETTER SHARED.</h2>
+              <p class="contact-text">
+                Planning a catch-up, checking table availability, or asking about today’s brews? Reach out directly on WhatsApp, give us a ring, or follow our daily stories.
+              </p>
+              <div class="contact-meta">
+                <span>Jhunsi, Prayagraj</span>
+                <span aria-hidden="true">·</span>
+                <span class="tabular-nums">Every day, 9:00 AM – 10:00 PM</span>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <a
+                href="https://wa.me/918858626787"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-btn-primary"
+              >
+                <span class="contact-btn-left">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                  </svg>
+                  <span>Message on WhatsApp</span>
+                </span>
+                <span class="contact-btn-sub tabular-nums">+91 88586 26787</span>
+              </a>
+
+              <a href="tel:+918858626787" class="contact-btn-secondary">
+                <span class="contact-btn-left">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="contact-btn-icon">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                  <span>Call the Café</span>
+                </span>
+                <span class="contact-btn-sub tabular-nums">+91 88586 26787</span>
+              </a>
+
+              <a
+                href="https://www.instagram.com/lolocafe.jhunsi/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-btn-secondary"
+              >
+                <span class="contact-btn-left">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="contact-btn-icon">
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                  </svg>
+                  <span>Follow on Instagram</span>
+                </span>
+                <span class="contact-btn-sub">@lolocafe.jhunsi</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================================================================
+         10. FOOTER
+         =================================================================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand-col">
+            <img
+              src="assets/photos/lolo-logo-cream.png"
+              alt="LOLO Café Logo"
+              referrerpolicy="no-referrer"
+              class="footer-logo"
+            />
+            <p class="footer-statement">
+              A neighbourhood café in Jhunsi, Prayagraj offering a welcoming space for coffee, conversations, friends and everyday moments.
+            </p>
+          </div>
+
+          <div class="footer-nav-col">
+            <p class="footer-col-title">Explore</p>
+            <nav aria-label="Footer Navigation" class="footer-nav">
+              <a href="#home" data-scroll-link class="footer-nav-link">Home</a>
+              <a href="#our-story" data-scroll-link class="footer-nav-link">Our Story</a>
+              <a href="#experience" data-scroll-link class="footer-nav-link">Experience</a>
+              <a href="#gallery" data-scroll-link class="footer-nav-link">Gallery</a>
+              <a href="#find-us" data-scroll-link class="footer-nav-link">Find Us</a>
+            </nav>
+          </div>
+
+          <div class="footer-visit-col">
+            <p class="footer-col-title">Visit &amp; Connect</p>
+            <p class="footer-address">
+              CWF7+F8Q, Avas Vikas, Sector Number 2, Yojna-3, Jhusi, Prayagraj, Uttar Pradesh 211019, India
+            </p>
+            <p class="footer-hours tabular-nums">Every day, 9:00 AM – 10:00 PM</p>
+            <div class="footer-links-row">
+              <a href="tel:+918858626787" class="footer-inline-link tabular-nums">+91 88586 26787</a>
+              <a
+                href="https://www.instagram.com/lolocafe.jhunsi/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-inline-link"
+              >
+                @lolocafe.jhunsi
+              </a>
+              <a
+                href="https://wa.me/918858626787"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-inline-link"
+              >
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© <span id="footer-year">2026</span> LOLO Café. All rights reserved.</p>
+          <p>Jhunsi, Prayagraj</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/cafeConfig.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
