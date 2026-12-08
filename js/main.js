@@ -438,4 +438,81 @@
       }
     });
   }
+
+  // -------------------------------------------------------------------------
+  // 9. Customer Love / Google Reviews Sync from CAFE_CONFIG
+  // -------------------------------------------------------------------------
+  var testimonialsGrid = document.getElementById('testimonials-grid');
+  var reviewItems = config.reviews;
+
+  if (testimonialsGrid && Array.isArray(reviewItems) && reviewItems.length > 0) {
+    var starSvg =
+      '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>';
+
+    testimonialsGrid.innerHTML = '';
+    reviewItems.forEach(function (rev) {
+      var rating = Math.max(1, Math.min(5, Number(rev.rating) || 5));
+      var card = document.createElement('article');
+      card.className = 'review-card';
+      card.setAttribute('data-reveal', '');
+
+      var top = document.createElement('div');
+      top.className = 'review-card-top';
+
+      var meta = document.createElement('div');
+      meta.className = 'review-card-meta';
+
+      var label = document.createElement('span');
+      label.className = 'review-label';
+      label.appendChild(document.createTextNode('Google Review'));
+      if (rev.timeAgo) {
+        label.appendChild(document.createTextNode(' · '));
+        var timeSpan = document.createElement('span');
+        timeSpan.className = 'review-time';
+        timeSpan.textContent = rev.timeAgo;
+        label.appendChild(timeSpan);
+      }
+
+      var stars = document.createElement('div');
+      stars.className = 'review-stars';
+      stars.setAttribute('aria-label', rating + ' out of 5 stars');
+      stars.innerHTML = new Array(rating + 1).join(starSvg);
+
+      meta.appendChild(label);
+      meta.appendChild(stars);
+
+      var quote = document.createElement('blockquote');
+      quote.className = 'review-quote';
+      quote.textContent = '“' + (rev.quote || '') + '”';
+
+      top.appendChild(meta);
+      top.appendChild(quote);
+
+      if (Array.isArray(rev.subRatings) && rev.subRatings.length > 0) {
+        var breakdown = document.createElement('p');
+        breakdown.className = 'review-breakdown tabular-nums';
+        breakdown.textContent = rev.subRatings.join(' · ');
+        top.appendChild(breakdown);
+      }
+
+      var footer = document.createElement('footer');
+      footer.className = 'review-footer';
+
+      var authorEl = document.createElement('p');
+      authorEl.className = 'review-author';
+      authorEl.textContent = rev.author || 'Guest';
+
+      var contextEl = document.createElement('p');
+      contextEl.className = 'review-context';
+      contextEl.textContent = rev.meta || 'Verified Google Review';
+
+      footer.appendChild(authorEl);
+      footer.appendChild(contextEl);
+
+      card.appendChild(top);
+      card.appendChild(footer);
+      testimonialsGrid.appendChild(card);
+      observeReveal(card);
+    });
+  }
 })();

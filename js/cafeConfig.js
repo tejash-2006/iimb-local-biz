@@ -2,7 +2,7 @@
  * CENTRAL BUSINESS & MEDIA CONFIGURATION FOR LOLO CAFÉ (VANILLA JS)
  * -----------------------------------------------------------------
  * Edit this file to update business hours, contact links, copy,
- * sample review cards, or swap photography & video files.
+ * Google reviews, or swap photography & video files.
  */
 
 window.CAFE_CONFIG = {
@@ -35,6 +35,34 @@ window.CAFE_CONFIG = {
     instagramHandle: '@lolocafe.jhunsi',
     instagramHref: 'https://www.instagram.com/lolocafe.jhunsi/',
   },
+
+  reviews: [
+    {
+      author: 'Tejash',
+      meta: 'Local Guide · 11 reviews · 56 photos',
+      timeAgo: 'a year ago',
+      rating: 5,
+      quote:
+        'Amazing Taste with decent pricing. Staff was very polite and friendly and the dishes are always delicious. Never Disappoints :)',
+    },
+    {
+      author: 'Akarshit Yadav',
+      meta: '3 reviews · 5 photos',
+      timeAgo: '2 years ago',
+      rating: 5,
+      quote:
+        'One of best private cafe with best quality of fast food and drinks. The nature of owner is cool and very funny .... ❣️',
+    },
+    {
+      author: 'Studio Shanti Photography',
+      meta: 'Local Guide · 31 reviews',
+      timeAgo: 'a year ago',
+      rating: 5,
+      quote:
+        "I have ordered many times from this restaurant. The service, food and staff is always good. It's completely veg and has a good variety in the menu. They made the food as per my taste, non spicy and fresh. Recommended!",
+      subRatings: ['Food: 5', 'Service: 5', 'Atmosphere: 5'],
+    },
+  ],
 
   experienceItems: [
     {
